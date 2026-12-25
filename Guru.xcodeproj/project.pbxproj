@@ -1,0 +1,107 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+		D89DA5387461F890D0984114 /* Guru.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Guru.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		3DAC387DAE1874718220724D /* Guru */ = {isa = PBXFileSystemSynchronizedRootGroup; path = Guru; sourceTree = "<group>"; };
+		0B58016C95A560932CAB4039 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		D2B1ED465487FB4E3B4F0853 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		9D5E575FED1906A1F064A9F6 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		090D7FDE46D6ADCB2915F21A /* Guru */ = {isa = PBXNativeTarget; buildConfigurationList = 37D7AB34D74114CD0EDB0F47; buildPhases = (0B58016C95A560932CAB4039, D2B1ED465487FB4E3B4F0853, 9D5E575FED1906A1F064A9F6, ); buildRules = (); dependencies = (); fileSystemSynchronizedGroups = (3DAC387DAE1874718220724D, ); name = Guru; productName = Guru; productReference = D89DA5387461F890D0984114; productType = "com.apple.product-type.application"; };
+		241993FA8C9DC620F40E2C6D /* GuruTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = GuruTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		2922B95D8BC0A3269F80FDE9 /* GuruTests */ = {isa = PBXFileSystemSynchronizedRootGroup; path = GuruTests; sourceTree = "<group>"; };
+		841753D98E87DE95666C869E = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		09723916F95D2D4629E49AE0 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		5C5F729E6FC300DADE8386EB = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		232987654DE6F8D8A0CCEA8B /* GuruTests */ = {isa = PBXNativeTarget; buildConfigurationList = C666AB47BE10260653F15A31; buildPhases = (841753D98E87DE95666C869E, 09723916F95D2D4629E49AE0, 5C5F729E6FC300DADE8386EB, ); buildRules = (); dependencies = (1658D406501A5B9DF982FA25, ); fileSystemSynchronizedGroups = (2922B95D8BC0A3269F80FDE9, ); name = GuruTests; productName = GuruTests; productReference = 241993FA8C9DC620F40E2C6D; productType = "com.apple.product-type.bundle.unit-test"; };
+		1A19FDC6FDDDF8E9C68CD49C = {isa = PBXContainerItemProxy; containerPortal = D46BDF376DD5B95B5CAB1B7D; proxyType = 1; remoteGlobalIDString = 090D7FDE46D6ADCB2915F21A; remoteInfo = app; };
+		1658D406501A5B9DF982FA25 = {isa = PBXTargetDependency; target = 090D7FDE46D6ADCB2915F21A; targetProxy = 1A19FDC6FDDDF8E9C68CD49C; };
+		81A2C4F0F839E6D108035149 = {isa = PBXGroup; children = (D89DA5387461F890D0984114, 241993FA8C9DC620F40E2C6D, ); name = Products; sourceTree = "<group>"; };
+		5ADDF1F528346C7D46663CAF = {isa = PBXGroup; children = (3DAC387DAE1874718220724D, 2922B95D8BC0A3269F80FDE9, 81A2C4F0F839E6D108035149, ); sourceTree = "<group>"; };
+		D46BDF376DD5B95B5CAB1B7D = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 1620; }; buildConfigurationList = F3C6C455A7224DB8A52ECE38; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, id, Base, ); mainGroup = 5ADDF1F528346C7D46663CAF; minimizedProjectReferenceProxies = 1; preferredProjectObjectVersion = 77; productRefGroup = 81A2C4F0F839E6D108035149; projectDirPath = ""; projectRoot = ""; targets = (090D7FDE46D6ADCB2915F21A, 232987654DE6F8D8A0CCEA8B, ); };
+		EFA3E1F07E23150DC037DEE1 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {
+			ALWAYS_SEARCH_USER_PATHS = NO;
+			CLANG_ENABLE_MODULES = YES;
+			COPY_PHASE_STRIP = NO;
+			CODE_SIGN_STYLE = Automatic;
+			CURRENT_PROJECT_VERSION = 1;
+			MARKETING_VERSION = 1.0;
+			ENABLE_USER_SCRIPT_SANDBOXING = YES;
+			IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+			SDKROOT = iphoneos;
+			SWIFT_VERSION = 6.0;
+			TARGETED_DEVICE_FAMILY = "1,2";
+			GENERATE_INFOPLIST_FILE = YES;
+			GCC_TREAT_WARNINGS_AS_ERRORS = YES;
+			DEBUG_INFORMATION_FORMAT = dwarf;
+			ENABLE_TESTABILITY = YES;
+			ONLY_ACTIVE_ARCH = YES;
+			SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+			SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			GCC_OPTIMIZATION_LEVEL = 0;
+		}; name = Debug; };
+		69F7A63299932D5545F1C5FC /* Release */ = {isa = XCBuildConfiguration; buildSettings = {
+			ALWAYS_SEARCH_USER_PATHS = NO;
+			CLANG_ENABLE_MODULES = YES;
+			COPY_PHASE_STRIP = NO;
+			CODE_SIGN_STYLE = Automatic;
+			CURRENT_PROJECT_VERSION = 1;
+			MARKETING_VERSION = 1.0;
+			ENABLE_USER_SCRIPT_SANDBOXING = YES;
+			IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+			SDKROOT = iphoneos;
+			SWIFT_VERSION = 6.0;
+			TARGETED_DEVICE_FAMILY = "1,2";
+			GENERATE_INFOPLIST_FILE = YES;
+			GCC_TREAT_WARNINGS_AS_ERRORS = YES;
+			DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+			SWIFT_COMPILATION_MODE = wholemodule;
+			VALIDATE_PRODUCT = YES;
+		}; name = Release; };
+		F3C6C455A7224DB8A52ECE38 = {isa = XCConfigurationList; buildConfigurations = (EFA3E1F07E23150DC037DEE1, 69F7A63299932D5545F1C5FC, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		BBD0E386B9DF4291CA85153C /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {
+			ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+			PRODUCT_BUNDLE_IDENTIFIER = id.situs.guru;
+			PRODUCT_NAME = "$(TARGET_NAME)";
+			LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", );
+			INFOPLIST_KEY_CFBundleDisplayName = Guru;
+			INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+			INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+			INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+			INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+			INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.reference";
+			INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+		}; name = Debug; };
+		A5E0BD80DE02E89FE7BB2DD0 /* Release */ = {isa = XCBuildConfiguration; buildSettings = {
+			ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+			PRODUCT_BUNDLE_IDENTIFIER = id.situs.guru;
+			PRODUCT_NAME = "$(TARGET_NAME)";
+			LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", );
+			INFOPLIST_KEY_CFBundleDisplayName = Guru;
+			INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+			INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+			INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+			INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+			INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.reference";
+			INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+		}; name = Release; };
+		37D7AB34D74114CD0EDB0F47 = {isa = XCConfigurationList; buildConfigurations = (BBD0E386B9DF4291CA85153C, A5E0BD80DE02E89FE7BB2DD0, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		05F04584AC55B2870D57B543 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {
+			BUNDLE_LOADER = "$(TEST_HOST)";
+			TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Guru.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Guru";
+			PRODUCT_BUNDLE_IDENTIFIER = id.situs.guru.tests;
+			PRODUCT_NAME = "$(TARGET_NAME)";
+		}; name = Debug; };
+		99C80797D93EF5B9F5DD95EC /* Release */ = {isa = XCBuildConfiguration; buildSettings = {
+			BUNDLE_LOADER = "$(TEST_HOST)";
+			TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Guru.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Guru";
+			PRODUCT_BUNDLE_IDENTIFIER = id.situs.guru.tests;
+			PRODUCT_NAME = "$(TARGET_NAME)";
+		}; name = Release; };
+		C666AB47BE10260653F15A31 = {isa = XCConfigurationList; buildConfigurations = (05F04584AC55B2870D57B543, 99C80797D93EF5B9F5DD95EC, ); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+	};
+	rootObject = D46BDF376DD5B95B5CAB1B7D;
+}
