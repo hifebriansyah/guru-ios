@@ -4,7 +4,7 @@ This is the iOS app of guru. **It also has a website and an Android version. Whe
 
 | Folder | What it is | Repo |
 |---|---|---|
-| `../guru` | website (guru.situs.id) | https://github.com/hifebriansyah/guru |
+| `../guru-web` | website (guru.situs.id) | https://github.com/hifebriansyah/guru-web |
 | `../guru-android` | Android app (Kotlin, Jetpack Compose) | https://github.com/hifebriansyah/guru-android |
 
 - Nothing is shared by code: each project has its own copy, so every change has to be made by hand in each one.

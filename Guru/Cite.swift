@@ -2,7 +2,7 @@ import Foundation
 
 // The teachers never write addresses: they write citation tags like [[quran 2:286]] and this builds the link, only when the tag has
 // exactly the expected shape. Anything else stays plain text, so a made-up reference can never become a made-up link.
-// The same rules as ../guru/app/lib/cite.ts.
+// The same rules as ../guru-web/app/lib/cite.ts.
 
 private let surahs = """
     al-fatihah al-baqarah ali-imran an-nisa al-maidah al-anam al-araf al-anfal at-taubah yunus hud yusuf ar-rad ibrahim al-hijr an-nahl \

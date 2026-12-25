@@ -25,7 +25,7 @@ struct Logo: View {
     }
 }
 
-/// Three rings, the top right cut out like a G. The same shapes and colours as ../guru/app/components/Logo.tsx: change both together.
+/// Three rings, the top right cut out like a G. The same shapes and colours as ../guru-web/app/components/Logo.tsx: change both together.
 private struct Mark: View {
     private static let rings: [(radius: CGFloat, width: CGFloat, color: UInt32)] = [(21.24, 5.52, 0x4F8FCB), (16.05, 4.86, 0x77C4CF), (10.1, 7.1, 0xA3D6E7)]
 

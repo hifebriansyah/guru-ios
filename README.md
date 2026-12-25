@@ -1,6 +1,6 @@
 # Guru for iOS
 
-Ask Gurus Their Perspectives: the native iPhone and iPad app of [guru.situs.id](https://guru.situs.id) (project `../guru`; the Android app is
+Ask Gurus Their Perspectives: the native iPhone and iPad app of [guru.situs.id](https://guru.situs.id) (project `../guru-web`; the Android app is
 `../guru-android`). One question, one answer from each teacher, shown as soon as it is ready. Swift and SwiftUI, no WebView; iOS 17 and later.
 
 ## What it does
@@ -12,7 +12,7 @@ Ask Gurus Their Perspectives: the native iPhone and iPad app of [guru.situs.id](
 - Share sends the question's address on the site (`https://guru.situs.id/<slug>`). Addresses of the site open in the browser, not in the app: universal links need a paid Apple Developer account and an `apple-app-site-association`
   file on the site.
 
-It talks to the same Worker as the site (`guru-worker.situs.id`, code in `../guru/worker/guru.js`). The Worker only answers its own site, so the
+It talks to the same Worker as the site (`guru-worker.situs.id`, code in `../guru-web/worker/guru.js`). The Worker only answers its own site, so the
 app sends the site's address as `Origin`. No key or secret is in the app.
 
 ## Build
@@ -33,7 +33,7 @@ a new file in them is part of the app without a change to the project file.
 | `Guru/Api.swift` | The Worker: `POST /ask` (a stream, one line per teacher) and `GET /answer/<slug>` |
 | `Guru/AskState.swift` | What is on the screen, as pure functions |
 | `Guru/GuruModel.swift` | Runs the requests and keeps the state |
-| `Guru/Cite.swift` | An answer's text to paragraphs, bold, italics and links; same rules as `../guru/app/lib/cite.ts` |
+| `Guru/Cite.swift` | An answer's text to paragraphs, bold, italics and links; same rules as `../guru-web/app/lib/cite.ts` |
 | `Guru/Teachers.swift`, `Strings.swift`, `Settings.swift` | The teachers, the wording in both languages, the saved choices |
 | `Guru/UI/` | The SwiftUI screens; colours in `Theme.swift` |
 | `tools/make_icons.py` | Writes `Assets.xcassets`: the icons ([Lucide](https://lucide.dev), ISC License), the logo and the app icon (needs Pillow) |

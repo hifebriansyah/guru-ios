@@ -1,6 +1,6 @@
 import SwiftUI
 
-/// The palette of the site (../guru/app/styles/app.css).
+/// The palette of the site (../guru-web/app/styles/app.css).
 struct Palette: Sendable {
     let page: Color
     let blobs: [Color]

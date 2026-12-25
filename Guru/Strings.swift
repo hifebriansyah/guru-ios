@@ -9,7 +9,7 @@ struct Section: Sendable {
     }
 }
 
-/// The wording of the app, in both languages; the same as ../guru/app/i18n. The language setting is only for the app: the teachers answer in
+/// The wording of the app, in both languages; the same as ../guru-web/app/i18n. The language setting is only for the app: the teachers answer in
 /// the language of the question.
 struct Strings: Sendable {
     let intro: String

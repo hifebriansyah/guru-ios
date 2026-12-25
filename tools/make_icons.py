@@ -3,7 +3,7 @@
 
     python3 tools/make_icons.py [path to a lucide-react package]
 
-The icons come from lucide-react (default: ../guru/node_modules/lucide-react). The app icon needs Pillow (pip3 install pillow).
+The icons come from lucide-react (default: ../guru-web/node_modules/lucide-react). The app icon needs Pillow (pip3 install pillow).
 """
 import json
 import re
@@ -11,7 +11,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-LUCIDE = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT.parent / "guru/node_modules/lucide-react"
+LUCIDE = Path(sys.argv[1]) if len(sys.argv) > 1 else ROOT.parent / "guru-web/node_modules/lucide-react"
 OUT = ROOT / "Guru/Assets.xcassets"
 ICONS = ["arrow-up", "info", "moon", "settings-2", "share-2", "shield", "sun", "x"]
 INFO = {"info": {"author": "xcode", "version": 1}}
@@ -43,8 +43,8 @@ for icon in ICONS:
                    "properties": {"preserves-vector-representation": True, "template-rendering-intent": "template"}})
     (folder / f"{icon}.svg").write_text(lucide(icon))
 
-# the app icon: the site's own drawing of the logo (../guru/tools/make_icons.py) on the dark page colour
-sys.path.insert(0, str(ROOT.parent / "guru/tools"))
+# the app icon: the site's own drawing of the logo (../guru-web/tools/make_icons.py) on the dark page colour
+sys.path.insert(0, str(ROOT.parent / "guru-web/tools"))
 sys.dont_write_bytecode = True
 from make_icons import PAGE, draw  # noqa: E402
 

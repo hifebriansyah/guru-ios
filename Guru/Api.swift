@@ -1,6 +1,6 @@
 import Foundation
 
-/// One line of a streamed answer (POST /ask of ../guru/worker/guru.js).
+/// One line of a streamed answer (POST /ask of ../guru-web/worker/guru.js).
 enum Line: Equatable, Sendable {
     /// The first line: which teachers will answer (the others say `decline`), or `outOfScope` with a `message` when none can.
     struct Screener: Equatable, Sendable {

@@ -1,6 +1,6 @@
 enum Lang: String, CaseIterable, Sendable { case id, en }
 
-/// The teachers, in the order the answers are shown: by popularity in Indonesia. The same list as ../guru/app/lib/teachers.ts.
+/// The teachers, in the order the answers are shown: by popularity in Indonesia. The same list as ../guru-web/app/lib/teachers.ts.
 enum Teacher: String, CaseIterable, Sendable {
     case islam, protestant, catholic, hinduism, buddhism, confucianism, abism
 
